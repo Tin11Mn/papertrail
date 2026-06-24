@@ -1,0 +1,4 @@
+interface:
+  display_name: "PaperTrail"
+  short_description: "Reproduce research repos with evidence."
+  default_prompt: "Reproduce this paper repository and give me a ranked improvement report."

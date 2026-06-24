@@ -1,0 +1,18 @@
+project_name: my-paper-reproduction
+workspace: ./workspace
+report_dir: ./reports
+runtime: docker
+install: [] # Add exact setup commands after inspecting the target repository.
+run: [] # Copy a suggested smoke command from the planning report, then review it.
+expected_artifacts:
+  - checkpoints/
+paper:
+  title: ""
+  url: ""
+  dataset_revision: ""
+  seed: ""
+  target_metric: ""
+  evaluation_protocol: ""
+limits:
+  timeout_seconds: 1800
+  memory: 16g

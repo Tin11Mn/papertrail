@@ -1,0 +1,19 @@
+# karpathy/minGPT: zero-dependency structural smoke validation.
+project_name: mingpt-structural-smoke
+workspace: ./workspace
+report_dir: ./reports/mingpt-structural-smoke
+runtime: local
+install: []
+run:
+  - python -m compileall mingpt
+expected_artifacts: []
+paper:
+  title: "Improving Language Understanding by Generative Pre-Training"
+  url: "https://openai.com/index/language-unsupervised/"
+  dataset_revision: "Not downloaded for structural smoke validation"
+  seed: "Not applicable: compilation only"
+  target_metric: "Not evaluated: compilation only"
+  evaluation_protocol: "Python source compilation; no model import, data download, or training"
+limits:
+  timeout_seconds: 120
+  memory: 2g
